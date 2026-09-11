@@ -1,0 +1,48 @@
+q = []
+
+def Enqueue():
+    if len(q) == size:
+        print("Queue is Full!!!!")
+    else:
+        element = input("Enter the element: ")
+        q.append(element)
+        print(element, "is added to the Queue!")
+
+
+def dequeue():
+    if not q:
+        print("Queue is Empty!!!")
+    else:
+        e = q.pop(0)
+        print("Element removed!!:", e)
+
+
+def display():
+    print("Queue:", q)
+
+
+size = int(input("Enter the size of Queue: "))
+
+while True:
+    print("\nSelect the Operation:")
+    print("1. Add")
+    print("2. Delete")
+    print("3. Display")
+    print("4. Quit")
+
+    choice = int(input("Enter your choice: "))
+
+    if choice == 1:
+        Enqueue()
+
+    elif choice == 2:
+        dequeue()
+
+    elif choice == 3:
+        display()
+
+    elif choice == 4:
+        break
+
+    else:
+        print("Invalid Option!!!")
